@@ -1,0 +1,12 @@
+# Local files and Python caches
+.DS_Store
+.venv/
+__pycache__/
+
+# Course materials outside the SDR project
+/*.ipynb
+/*.pdf
+/*.png
+/CSV-20261028/
+/untitled.grc
+/untitled.py
