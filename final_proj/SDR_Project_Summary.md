@@ -26,3 +26,13 @@ On 14 December, `confirm_2100.py` recorded four baseline/load pairs in each of f
 At 2.096–2.104 MHz, the mean load-minus-baseline differences were +0.006, +0.099, −0.090 and −0.008 dB in block order. The pooled near mean was −0.001 dB (5 of 8 pairs positive), and the pooled far mean was +0.004 dB (4 of 8 positive). The original +0.115 dB near effect did not reproduce, and the distance test did not establish antenna pickup.
 
 Before collecting a full training dataset, run a targeted discovery pilot with two active workload types and idle as a reference. Use repeated, randomized runs at roughly comparable CPU utilization and reserve a fresh session to validate any selected frequencies and evaluate classification.
+
+## Workload pilot · 14 December 2026
+
+A randomized 1–301 MHz sweep with one worker per active workload screened six discovery blocks and eight held-out blocks. The best of five shortlisted bands classified 10 of 16 held-out compute and memory captures. The sweep is saved in `captures/workload-pilot-20261214-132743.npz`.
+
+A follow-up tested narrowband captures around 8.212, 69.750 and 294.750 MHz with the antenna about 2 cm above the keyboard and gain fixed at 20.7 dB. Each of 14 randomized blocks included idle, two integer-arithmetic workers, two workers repeatedly copying between 128 MiB arrays, and an intermittent arithmetic worker with 50 ms active and 150 ms sleeping. Idle retained ordinary macOS background activity. The first six blocks selected the bin using leave-one-block-out accuracy and supplied the class centroids. The final eight blocks evaluated the frozen classifier in the same antenna setup.
+
+The selected 8 kHz band was **69.716–69.724 MHz**, centered at 69.719997 MHz with the SDR tuned to 69.499997 MHz. A nearest-centroid rule correctly classified 16 of 16 held-out compute and memory captures. Including the intermittent workload, it correctly classified 23 of 24 active captures (compute 8/8, memory 8/8, intermittent 7/8). The four-class analysis selected a different bin and correctly classified 24 of 32 captures, including 3 of 8 idle captures. The targeted data are saved in `captures/workload-targeted-20261214-133727.npz`.
+
+This band is viable for pilot collection with the tested setup and workloads. Repeat on a separate day with the intended workloads to measure session-to-session performance. The emitting component and coupling path remain unresolved.
