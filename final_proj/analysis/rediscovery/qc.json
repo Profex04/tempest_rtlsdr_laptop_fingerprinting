@@ -1,0 +1,1101 @@
+{
+  "database": "captures/rediscovery/512307/dataset.sqlite3",
+  "sets": [
+    {
+      "id": "20261217-114248-b5fde45a",
+      "seed": 512307,
+      "position": "keyboard-center",
+      "height_mm": 2.0,
+      "orientation": "horizontal",
+      "started_at": "2026-12-17T02:42:48.117+00:00",
+      "completed": true,
+      "trials": {
+        "expected": 7,
+        "completed": 7,
+        "windows": 28
+      },
+      "capture_order": [
+        {
+          "trial": 1,
+          "workload": "idle",
+          "actual": [
+            154600000,
+            69499997,
+            177400000,
+            221677000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 2,
+          "workload": "compute",
+          "actual": [
+            177400000,
+            154600000,
+            69499997,
+            221677000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 3,
+          "workload": "mixed",
+          "actual": [
+            221677000,
+            177400000,
+            154600000,
+            69499997
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 4,
+          "workload": "memory",
+          "actual": [
+            154600000,
+            221677000,
+            69499997,
+            177400000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 5,
+          "workload": "memory",
+          "actual": [
+            221677000,
+            177400000,
+            69499997,
+            154600000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 6,
+          "workload": "compute",
+          "actual": [
+            221677000,
+            154600000,
+            177400000,
+            69499997
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 7,
+          "workload": "mixed",
+          "actual": [
+            154600000,
+            177400000,
+            69499997,
+            221677000
+          ],
+          "matches_plan": true
+        }
+      ],
+      "tuning_counts": {
+        "154600000": 7,
+        "69499997": 7,
+        "177400000": 7,
+        "221677000": 7
+      },
+      "condition_tuning_counts": {
+        "idle:0c/0m": {
+          "154600000": 1,
+          "69499997": 1,
+          "177400000": 1,
+          "221677000": 1
+        },
+        "compute:4c/0m": {
+          "177400000": 1,
+          "154600000": 1,
+          "69499997": 1,
+          "221677000": 1
+        },
+        "mixed:1c/1m": {
+          "221677000": 1,
+          "177400000": 1,
+          "154600000": 1,
+          "69499997": 1
+        },
+        "memory:0c/2m": {
+          "154600000": 1,
+          "221677000": 1,
+          "69499997": 1,
+          "177400000": 1
+        },
+        "memory:0c/4m": {
+          "221677000": 1,
+          "177400000": 1,
+          "69499997": 1,
+          "154600000": 1
+        },
+        "compute:2c/0m": {
+          "221677000": 1,
+          "154600000": 1,
+          "177400000": 1,
+          "69499997": 1
+        },
+        "mixed:2c/2m": {
+          "154600000": 1,
+          "177400000": 1,
+          "69499997": 1,
+          "221677000": 1
+        }
+      },
+      "worker_cpu_pct_by_total_workers": {
+        "2": {
+          "count": 12,
+          "min": 198.2,
+          "max": 200.0,
+          "mean": 199.55
+        },
+        "4": {
+          "count": 12,
+          "min": 396.2,
+          "max": 399.4,
+          "mean": 398.2667
+        }
+      },
+      "window_worker_cpu_pct": {
+        "count": 24,
+        "min": 198.2,
+        "max": 399.4,
+        "mean": 298.9083
+      },
+      "cpu_temp_c": {
+        "count": 28,
+        "min": 45.3222,
+        "max": 94.496956,
+        "mean": 76.2346
+      },
+      "adc_rail_fraction": {
+        "count": 28,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "ac_power_counts": {
+        "1": 28
+      },
+      "external_display_counts": {
+        "2": 28
+      },
+      "telemetry_missing": {
+        "system_cpu_pct": 0,
+        "cpu_temp_c": 0,
+        "on_ac_power": 0,
+        "external_display_count": 0,
+        "memory_pressure_level": 0,
+        "telemetry_at": 0
+      },
+      "receiver_warnings": [],
+      "quality_flags": []
+    },
+    {
+      "id": "20261217-114853-4c93c44c",
+      "seed": 512307,
+      "position": "keyboard-center",
+      "height_mm": 2.0,
+      "orientation": "horizontal",
+      "started_at": "2026-12-17T02:48:53.399+00:00",
+      "completed": true,
+      "trials": {
+        "expected": 7,
+        "completed": 7,
+        "windows": 28
+      },
+      "capture_order": [
+        {
+          "trial": 1,
+          "workload": "mixed",
+          "actual": [
+            221677000,
+            69499997,
+            177400000,
+            154600000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 2,
+          "workload": "memory",
+          "actual": [
+            221677000,
+            177400000,
+            154600000,
+            69499997
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 3,
+          "workload": "idle",
+          "actual": [
+            177400000,
+            154600000,
+            221677000,
+            69499997
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 4,
+          "workload": "compute",
+          "actual": [
+            154600000,
+            69499997,
+            221677000,
+            177400000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 5,
+          "workload": "mixed",
+          "actual": [
+            69499997,
+            154600000,
+            177400000,
+            221677000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 6,
+          "workload": "compute",
+          "actual": [
+            221677000,
+            69499997,
+            154600000,
+            177400000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 7,
+          "workload": "memory",
+          "actual": [
+            177400000,
+            154600000,
+            221677000,
+            69499997
+          ],
+          "matches_plan": true
+        }
+      ],
+      "tuning_counts": {
+        "221677000": 7,
+        "69499997": 7,
+        "177400000": 7,
+        "154600000": 7
+      },
+      "condition_tuning_counts": {
+        "mixed:2c/2m": {
+          "221677000": 1,
+          "69499997": 1,
+          "177400000": 1,
+          "154600000": 1
+        },
+        "memory:0c/2m": {
+          "221677000": 1,
+          "177400000": 1,
+          "154600000": 1,
+          "69499997": 1
+        },
+        "idle:0c/0m": {
+          "177400000": 1,
+          "154600000": 1,
+          "221677000": 1,
+          "69499997": 1
+        },
+        "compute:2c/0m": {
+          "154600000": 1,
+          "69499997": 1,
+          "221677000": 1,
+          "177400000": 1
+        },
+        "mixed:1c/1m": {
+          "69499997": 1,
+          "154600000": 1,
+          "177400000": 1,
+          "221677000": 1
+        },
+        "compute:4c/0m": {
+          "221677000": 1,
+          "69499997": 1,
+          "154600000": 1,
+          "177400000": 1
+        },
+        "memory:0c/4m": {
+          "177400000": 1,
+          "154600000": 1,
+          "221677000": 1,
+          "69499997": 1
+        }
+      },
+      "worker_cpu_pct_by_total_workers": {
+        "2": {
+          "count": 12,
+          "min": 197.8,
+          "max": 200.0,
+          "mean": 199.2083
+        },
+        "4": {
+          "count": 12,
+          "min": 395.8,
+          "max": 400.0,
+          "mean": 398.2
+        }
+      },
+      "window_worker_cpu_pct": {
+        "count": 24,
+        "min": 197.8,
+        "max": 400.0,
+        "mean": 298.7042
+      },
+      "cpu_temp_c": {
+        "count": 28,
+        "min": 54.291252,
+        "max": 95.30698,
+        "mean": 75.8758
+      },
+      "adc_rail_fraction": {
+        "count": 28,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "ac_power_counts": {
+        "1": 28
+      },
+      "external_display_counts": {
+        "2": 28
+      },
+      "telemetry_missing": {
+        "system_cpu_pct": 0,
+        "cpu_temp_c": 0,
+        "on_ac_power": 0,
+        "external_display_count": 0,
+        "memory_pressure_level": 0,
+        "telemetry_at": 0
+      },
+      "receiver_warnings": [],
+      "quality_flags": []
+    },
+    {
+      "id": "20261217-115459-ed6d876e",
+      "seed": 512307,
+      "position": "keyboard-center",
+      "height_mm": 2.0,
+      "orientation": "horizontal",
+      "started_at": "2026-12-17T02:54:59.340+00:00",
+      "completed": true,
+      "trials": {
+        "expected": 7,
+        "completed": 7,
+        "windows": 28
+      },
+      "capture_order": [
+        {
+          "trial": 1,
+          "workload": "compute",
+          "actual": [
+            69499997,
+            177400000,
+            221677000,
+            154600000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 2,
+          "workload": "mixed",
+          "actual": [
+            69499997,
+            154600000,
+            221677000,
+            177400000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 3,
+          "workload": "memory",
+          "actual": [
+            154600000,
+            69499997,
+            177400000,
+            221677000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 4,
+          "workload": "compute",
+          "actual": [
+            69499997,
+            177400000,
+            154600000,
+            221677000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 5,
+          "workload": "mixed",
+          "actual": [
+            154600000,
+            221677000,
+            69499997,
+            177400000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 6,
+          "workload": "idle",
+          "actual": [
+            221677000,
+            177400000,
+            69499997,
+            154600000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 7,
+          "workload": "memory",
+          "actual": [
+            177400000,
+            69499997,
+            221677000,
+            154600000
+          ],
+          "matches_plan": true
+        }
+      ],
+      "tuning_counts": {
+        "69499997": 7,
+        "177400000": 7,
+        "221677000": 7,
+        "154600000": 7
+      },
+      "condition_tuning_counts": {
+        "compute:4c/0m": {
+          "69499997": 1,
+          "177400000": 1,
+          "221677000": 1,
+          "154600000": 1
+        },
+        "mixed:2c/2m": {
+          "69499997": 1,
+          "154600000": 1,
+          "221677000": 1,
+          "177400000": 1
+        },
+        "memory:0c/4m": {
+          "154600000": 1,
+          "69499997": 1,
+          "177400000": 1,
+          "221677000": 1
+        },
+        "compute:2c/0m": {
+          "69499997": 1,
+          "177400000": 1,
+          "154600000": 1,
+          "221677000": 1
+        },
+        "mixed:1c/1m": {
+          "154600000": 1,
+          "221677000": 1,
+          "69499997": 1,
+          "177400000": 1
+        },
+        "idle:0c/0m": {
+          "221677000": 1,
+          "177400000": 1,
+          "69499997": 1,
+          "154600000": 1
+        },
+        "memory:0c/2m": {
+          "177400000": 1,
+          "69499997": 1,
+          "221677000": 1,
+          "154600000": 1
+        }
+      },
+      "worker_cpu_pct_by_total_workers": {
+        "2": {
+          "count": 12,
+          "min": 198.7,
+          "max": 200.0,
+          "mean": 199.5
+        },
+        "4": {
+          "count": 12,
+          "min": 395.0,
+          "max": 399.4,
+          "mean": 398.15
+        }
+      },
+      "window_worker_cpu_pct": {
+        "count": 24,
+        "min": 198.7,
+        "max": 399.4,
+        "mean": 298.825
+      },
+      "cpu_temp_c": {
+        "count": 28,
+        "min": 56.905323,
+        "max": 94.06989,
+        "mean": 79.3177
+      },
+      "adc_rail_fraction": {
+        "count": 28,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "ac_power_counts": {
+        "1": 28
+      },
+      "external_display_counts": {
+        "2": 28
+      },
+      "telemetry_missing": {
+        "system_cpu_pct": 0,
+        "cpu_temp_c": 0,
+        "on_ac_power": 0,
+        "external_display_count": 0,
+        "memory_pressure_level": 0,
+        "telemetry_at": 0
+      },
+      "receiver_warnings": [],
+      "quality_flags": []
+    },
+    {
+      "id": "20261217-120105-7661d1db",
+      "seed": 512307,
+      "position": "keyboard-center",
+      "height_mm": 2.0,
+      "orientation": "horizontal",
+      "started_at": "2026-12-17T03:01:05.893+00:00",
+      "completed": true,
+      "trials": {
+        "expected": 7,
+        "completed": 7,
+        "windows": 28
+      },
+      "capture_order": [
+        {
+          "trial": 1,
+          "workload": "memory",
+          "actual": [
+            69499997,
+            221677000,
+            154600000,
+            177400000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 2,
+          "workload": "mixed",
+          "actual": [
+            177400000,
+            221677000,
+            154600000,
+            69499997
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 3,
+          "workload": "mixed",
+          "actual": [
+            177400000,
+            69499997,
+            221677000,
+            154600000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 4,
+          "workload": "memory",
+          "actual": [
+            69499997,
+            154600000,
+            177400000,
+            221677000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 5,
+          "workload": "compute",
+          "actual": [
+            177400000,
+            221677000,
+            69499997,
+            154600000
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 6,
+          "workload": "compute",
+          "actual": [
+            154600000,
+            221677000,
+            177400000,
+            69499997
+          ],
+          "matches_plan": true
+        },
+        {
+          "trial": 7,
+          "workload": "idle",
+          "actual": [
+            69499997,
+            221677000,
+            154600000,
+            177400000
+          ],
+          "matches_plan": true
+        }
+      ],
+      "tuning_counts": {
+        "69499997": 7,
+        "221677000": 7,
+        "154600000": 7,
+        "177400000": 7
+      },
+      "condition_tuning_counts": {
+        "memory:0c/4m": {
+          "69499997": 1,
+          "221677000": 1,
+          "154600000": 1,
+          "177400000": 1
+        },
+        "mixed:2c/2m": {
+          "177400000": 1,
+          "221677000": 1,
+          "154600000": 1,
+          "69499997": 1
+        },
+        "mixed:1c/1m": {
+          "177400000": 1,
+          "69499997": 1,
+          "221677000": 1,
+          "154600000": 1
+        },
+        "memory:0c/2m": {
+          "69499997": 1,
+          "154600000": 1,
+          "177400000": 1,
+          "221677000": 1
+        },
+        "compute:2c/0m": {
+          "177400000": 1,
+          "221677000": 1,
+          "69499997": 1,
+          "154600000": 1
+        },
+        "compute:4c/0m": {
+          "154600000": 1,
+          "221677000": 1,
+          "177400000": 1,
+          "69499997": 1
+        },
+        "idle:0c/0m": {
+          "69499997": 1,
+          "221677000": 1,
+          "154600000": 1,
+          "177400000": 1
+        }
+      },
+      "worker_cpu_pct_by_total_workers": {
+        "2": {
+          "count": 12,
+          "min": 197.8,
+          "max": 200.0,
+          "mean": 199.2
+        },
+        "4": {
+          "count": 12,
+          "min": 395.9,
+          "max": 400.0,
+          "mean": 398.8417
+        }
+      },
+      "window_worker_cpu_pct": {
+        "count": 24,
+        "min": 197.8,
+        "max": 400.0,
+        "mean": 299.0208
+      },
+      "cpu_temp_c": {
+        "count": 28,
+        "min": 54.044758,
+        "max": 94.0431,
+        "mean": 79.2863
+      },
+      "adc_rail_fraction": {
+        "count": 28,
+        "min": 0.0,
+        "max": 0.0,
+        "mean": 0.0
+      },
+      "ac_power_counts": {
+        "1": 28
+      },
+      "external_display_counts": {
+        "2": 28
+      },
+      "telemetry_missing": {
+        "system_cpu_pct": 0,
+        "cpu_temp_c": 0,
+        "on_ac_power": 0,
+        "external_display_count": 0,
+        "memory_pressure_level": 0,
+        "telemetry_at": 0
+      },
+      "receiver_warnings": [],
+      "quality_flags": []
+    }
+  ],
+  "quality_flags": [],
+  "visit_position_counts_by_condition_frequency": {
+    "idle:0c/0m": {
+      "154600000": {
+        "visit_1": 1,
+        "visit_2": 1,
+        "visit_4": 1,
+        "visit_3": 1
+      },
+      "69499997": {
+        "visit_2": 1,
+        "visit_4": 1,
+        "visit_3": 1,
+        "visit_1": 1
+      },
+      "177400000": {
+        "visit_3": 1,
+        "visit_1": 1,
+        "visit_2": 1,
+        "visit_4": 1
+      },
+      "221677000": {
+        "visit_4": 1,
+        "visit_3": 1,
+        "visit_1": 1,
+        "visit_2": 1
+      }
+    },
+    "compute:4c/0m": {
+      "177400000": {
+        "visit_1": 1,
+        "visit_4": 1,
+        "visit_2": 1,
+        "visit_3": 1
+      },
+      "154600000": {
+        "visit_2": 1,
+        "visit_3": 1,
+        "visit_4": 1,
+        "visit_1": 1
+      },
+      "69499997": {
+        "visit_3": 1,
+        "visit_2": 1,
+        "visit_1": 1,
+        "visit_4": 1
+      },
+      "221677000": {
+        "visit_4": 1,
+        "visit_1": 1,
+        "visit_3": 1,
+        "visit_2": 1
+      }
+    },
+    "mixed:1c/1m": {
+      "221677000": {
+        "visit_1": 1,
+        "visit_4": 1,
+        "visit_2": 1,
+        "visit_3": 1
+      },
+      "177400000": {
+        "visit_2": 1,
+        "visit_3": 1,
+        "visit_4": 1,
+        "visit_1": 1
+      },
+      "154600000": {
+        "visit_3": 1,
+        "visit_2": 1,
+        "visit_1": 1,
+        "visit_4": 1
+      },
+      "69499997": {
+        "visit_4": 1,
+        "visit_1": 1,
+        "visit_3": 1,
+        "visit_2": 1
+      }
+    },
+    "memory:0c/2m": {
+      "154600000": {
+        "visit_1": 1,
+        "visit_3": 1,
+        "visit_4": 1,
+        "visit_2": 1
+      },
+      "221677000": {
+        "visit_2": 1,
+        "visit_1": 1,
+        "visit_3": 1,
+        "visit_4": 1
+      },
+      "69499997": {
+        "visit_3": 1,
+        "visit_4": 1,
+        "visit_2": 1,
+        "visit_1": 1
+      },
+      "177400000": {
+        "visit_4": 1,
+        "visit_2": 1,
+        "visit_1": 1,
+        "visit_3": 1
+      }
+    },
+    "memory:0c/4m": {
+      "221677000": {
+        "visit_1": 1,
+        "visit_3": 1,
+        "visit_4": 1,
+        "visit_2": 1
+      },
+      "177400000": {
+        "visit_2": 1,
+        "visit_1": 1,
+        "visit_3": 1,
+        "visit_4": 1
+      },
+      "69499997": {
+        "visit_3": 1,
+        "visit_4": 1,
+        "visit_2": 1,
+        "visit_1": 1
+      },
+      "154600000": {
+        "visit_4": 1,
+        "visit_2": 1,
+        "visit_1": 1,
+        "visit_3": 1
+      }
+    },
+    "compute:2c/0m": {
+      "221677000": {
+        "visit_1": 1,
+        "visit_3": 1,
+        "visit_4": 1,
+        "visit_2": 1
+      },
+      "154600000": {
+        "visit_2": 1,
+        "visit_1": 1,
+        "visit_3": 1,
+        "visit_4": 1
+      },
+      "177400000": {
+        "visit_3": 1,
+        "visit_4": 1,
+        "visit_2": 1,
+        "visit_1": 1
+      },
+      "69499997": {
+        "visit_4": 1,
+        "visit_2": 1,
+        "visit_1": 1,
+        "visit_3": 1
+      }
+    },
+    "mixed:2c/2m": {
+      "154600000": {
+        "visit_1": 1,
+        "visit_4": 1,
+        "visit_2": 1,
+        "visit_3": 1
+      },
+      "177400000": {
+        "visit_2": 1,
+        "visit_3": 1,
+        "visit_4": 1,
+        "visit_1": 1
+      },
+      "69499997": {
+        "visit_3": 1,
+        "visit_2": 1,
+        "visit_1": 1,
+        "visit_4": 1
+      },
+      "221677000": {
+        "visit_4": 1,
+        "visit_1": 1,
+        "visit_3": 1,
+        "visit_2": 1
+      }
+    }
+  },
+  "workload_checks": {
+    "idle:0c/0m": {
+      "window_worker_cpu_pct": {
+        "count": 0,
+        "min": null,
+        "max": null,
+        "mean": null
+      },
+      "dram_read_gbps": {
+        "count": 16,
+        "min": 1.2388277515165758,
+        "max": 3.8570046307981953,
+        "mean": 1.9648
+      },
+      "dram_write_gbps": {
+        "count": 16,
+        "min": 0.039354810927879964,
+        "max": 0.766578270585105,
+        "mean": 0.251
+      }
+    },
+    "compute:4c/0m": {
+      "window_worker_cpu_pct": {
+        "count": 16,
+        "min": 395.8,
+        "max": 399.9,
+        "mean": 398.2
+      },
+      "dram_read_gbps": {
+        "count": 16,
+        "min": 1.0340766553496512,
+        "max": 4.995808989270897,
+        "mean": 1.729
+      },
+      "dram_write_gbps": {
+        "count": 16,
+        "min": 0.04149784976018703,
+        "max": 0.9192803741347251,
+        "mean": 0.1945
+      }
+    },
+    "mixed:1c/1m": {
+      "window_worker_cpu_pct": {
+        "count": 16,
+        "min": 197.8,
+        "max": 200.0,
+        "mean": 199.3812
+      },
+      "dram_read_gbps": {
+        "count": 16,
+        "min": 48.11576103197589,
+        "max": 54.20618382790485,
+        "mean": 51.6845
+      },
+      "dram_write_gbps": {
+        "count": 16,
+        "min": 52.154364275039036,
+        "max": 54.019725475005146,
+        "mean": 53.4236
+      }
+    },
+    "memory:0c/2m": {
+      "window_worker_cpu_pct": {
+        "count": 16,
+        "min": 197.8,
+        "max": 200.0,
+        "mean": 199.1813
+      },
+      "dram_read_gbps": {
+        "count": 16,
+        "min": 93.2930981840259,
+        "max": 97.70794331799779,
+        "mean": 95.6258
+      },
+      "dram_write_gbps": {
+        "count": 16,
+        "min": 96.655504439076,
+        "max": 99.13111827541483,
+        "mean": 97.7997
+      }
+    },
+    "memory:0c/4m": {
+      "window_worker_cpu_pct": {
+        "count": 16,
+        "min": 396.2,
+        "max": 400.0,
+        "mean": 398.3438
+      },
+      "dram_read_gbps": {
+        "count": 16,
+        "min": 83.97565514028436,
+        "max": 117.93084576423001,
+        "mean": 105.2738
+      },
+      "dram_write_gbps": {
+        "count": 16,
+        "min": 85.36734133854031,
+        "max": 115.77744104524723,
+        "mean": 106.6422
+      }
+    },
+    "compute:2c/0m": {
+      "window_worker_cpu_pct": {
+        "count": 16,
+        "min": 198.4,
+        "max": 200.0,
+        "mean": 199.5312
+      },
+      "dram_read_gbps": {
+        "count": 16,
+        "min": 1.0510760242637325,
+        "max": 7.676771002122321,
+        "mean": 2.7805
+      },
+      "dram_write_gbps": {
+        "count": 16,
+        "min": 0.055440596277208085,
+        "max": 6.094110802129352,
+        "mean": 0.6529
+      }
+    },
+    "mixed:2c/2m": {
+      "window_worker_cpu_pct": {
+        "count": 16,
+        "min": 395.0,
+        "max": 400.0,
+        "mean": 398.55
+      },
+      "dram_read_gbps": {
+        "count": 16,
+        "min": 89.81794481513667,
+        "max": 97.92756071909012,
+        "mean": 94.8529
+      },
+      "dram_write_gbps": {
+        "count": 16,
+        "min": 92.0202639496294,
+        "max": 97.8114924653659,
+        "mean": 95.0048
+      }
+    }
+  },
+  "thermal_states": {
+    "\u6b63\u5e38": 112
+  },
+  "counterbalance_verified": true,
+  "set_count": 4
+}

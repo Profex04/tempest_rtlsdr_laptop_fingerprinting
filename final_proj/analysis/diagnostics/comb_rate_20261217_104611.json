@@ -1,0 +1,50 @@
+[
+  {
+    "start": "2026-12-17T10:45:31.600267+09:00",
+    "rate": 2048000,
+    "offset_hz": -331,
+    "peak_db": 9.063972473144531,
+    "control_db": -0.1940542608499527,
+    "battery_pct": 80,
+    "on_ac_power": 0,
+    "charging": 0,
+    "external_display_count": 0,
+    "screen_brightness_pct": 50.0
+  },
+  {
+    "start": "2026-12-17T10:45:41.657411+09:00",
+    "rate": 1024000,
+    "offset_hz": -339,
+    "peak_db": 9.860516548156738,
+    "control_db": -0.1255343109369278,
+    "battery_pct": 80,
+    "on_ac_power": 0,
+    "charging": 0,
+    "external_display_count": 0,
+    "screen_brightness_pct": 50.0
+  },
+  {
+    "start": "2026-12-17T10:45:51.597771+09:00",
+    "rate": 1024000,
+    "offset_hz": -339,
+    "peak_db": 9.565649032592773,
+    "control_db": -0.0889546349644661,
+    "battery_pct": 80,
+    "on_ac_power": 0,
+    "charging": 0,
+    "external_display_count": 0,
+    "screen_brightness_pct": 50.0
+  },
+  {
+    "start": "2026-12-17T10:46:01.532221+09:00",
+    "rate": 2048000,
+    "offset_hz": -331,
+    "peak_db": 8.373496055603027,
+    "control_db": 0.015249855816364288,
+    "battery_pct": 80,
+    "on_ac_power": 0,
+    "charging": 0,
+    "external_display_count": 0,
+    "screen_brightness_pct": 50.0
+  }
+]

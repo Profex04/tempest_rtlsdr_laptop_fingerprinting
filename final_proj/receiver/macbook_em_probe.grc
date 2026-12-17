@@ -1,0 +1,135 @@
+options:
+  parameters:
+    author: ''
+    catch_exceptions: 'True'
+    category: '[GRC Hier Blocks]'
+    cmake_opt: ''
+    comment: ''
+    copyright: ''
+    description: Fixed-gain RF spectrum and waterfall for controlled load measurements.
+    gen_cmake: 'On'
+    gen_linking: dynamic
+    generate_options: qt_gui
+    hier_block_src_path: '.:'
+    id: macbook_em_probe
+    max_nouts: '0'
+    output_language: python
+    placement: (0,0)
+    qt_qss_theme: ''
+    realtime_scheduling: ''
+    run: 'True'
+    run_command: '{python} -u {filename}'
+    run_options: prompt
+    sizing_mode: fixed
+    thread_safe_setters: ''
+    title: MacBook EM probe
+    window_size: (1000,1000)
+  states:
+    bus_sink: false
+    bus_source: false
+    bus_structure: null
+    coordinate:
+    - 8
+    - 8
+    rotation: 0
+    state: enabled
+blocks:
+- name: samp_rate
+  id: variable
+  parameters:
+    value: 2.048e6
+  states:
+    coordinate:
+    - 256
+    - 12
+    rotation: 0
+    state: enabled
+- name: center_mhz
+  id: variable_qtgui_entry
+  parameters:
+    type: real
+    value: '2.0'
+    label: Center (MHz)
+    gui_hint: 0,0,1,1
+  states:
+    coordinate:
+    - 400
+    - 12
+    rotation: 0
+    state: enabled
+- name: rf_gain
+  id: variable_qtgui_entry
+  parameters:
+    type: real
+    value: '20.7'
+    label: Manual RF gain (dB)
+    gui_hint: 0,1,1,1
+  states:
+    coordinate:
+    - 600
+    - 12
+    rotation: 0
+    state: enabled
+- name: radio
+  id: soapy_rtlsdr_source
+  parameters:
+    type: fc32
+    samp_rate: samp_rate
+    center_freq: center_mhz * 1e6
+    agc: 'False'
+    gain: rf_gain
+    bias: 'False'
+  states:
+    coordinate:
+    - 32
+    - 196
+    rotation: 0
+    state: enabled
+- name: spectrum
+  id: qtgui_freq_sink_x
+  parameters:
+    type: complex
+    name: RF spectrum
+    fc: center_mhz * 1e6
+    bw: samp_rate
+    fftsize: '4096'
+    average: '0.2'
+    gui_hint: 1,0,1,2
+    grid: 'True'
+    ymin: '-100'
+    ymax: '0'
+  states:
+    coordinate:
+    - 440
+    - 156
+    rotation: 0
+    state: enabled
+- name: waterfall
+  id: qtgui_waterfall_sink_x
+  parameters:
+    type: complex
+    name: RF power over time
+    fc: center_mhz * 1e6
+    bw: samp_rate
+    fftsize: '4096'
+    int_min: '-90'
+    int_max: '-35'
+    gui_hint: 2,0,1,2
+  states:
+    coordinate:
+    - 440
+    - 336
+    rotation: 0
+    state: enabled
+connections:
+- - radio
+  - '0'
+  - spectrum
+  - '0'
+- - radio
+  - '0'
+  - waterfall
+  - '0'
+metadata:
+  file_format: 1
+  grc_version: 3.10.10.0

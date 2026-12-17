@@ -1,0 +1,786 @@
+[
+ {
+  "set_id": "20261216-210016-1c9c325d",
+  "trial": 1,
+  "height": 2.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-210016-1c9c325d",
+  "trial": 2,
+  "height": 2.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-210016-1c9c325d",
+  "trial": 3,
+  "height": 2.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-210016-1c9c325d",
+  "trial": 4,
+  "height": 2.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-210016-1c9c325d",
+  "trial": 5,
+  "height": 2.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-210016-1c9c325d",
+  "trial": 6,
+  "height": 2.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-210016-1c9c325d",
+  "trial": 7,
+  "height": 2.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-212244-c5f54087",
+  "trial": 1,
+  "height": 2.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-212244-c5f54087",
+  "trial": 2,
+  "height": 2.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-212244-c5f54087",
+  "trial": 3,
+  "height": 2.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-212244-c5f54087",
+  "trial": 4,
+  "height": 2.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-212244-c5f54087",
+  "trial": 5,
+  "height": 2.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-212244-c5f54087",
+  "trial": 6,
+  "height": 2.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-212244-c5f54087",
+  "trial": 7,
+  "height": 2.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-213128-badbb1f2",
+  "trial": 1,
+  "height": 2.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-213128-badbb1f2",
+  "trial": 2,
+  "height": 2.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-213128-badbb1f2",
+  "trial": 3,
+  "height": 2.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-213128-badbb1f2",
+  "trial": 4,
+  "height": 2.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-213128-badbb1f2",
+  "trial": 5,
+  "height": 2.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-213128-badbb1f2",
+  "trial": 6,
+  "height": 2.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-213128-badbb1f2",
+  "trial": 7,
+  "height": 2.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-213735-0ca4ddfb",
+  "trial": 1,
+  "height": 2.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-213735-0ca4ddfb",
+  "trial": 2,
+  "height": 2.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-213735-0ca4ddfb",
+  "trial": 3,
+  "height": 2.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-213735-0ca4ddfb",
+  "trial": 4,
+  "height": 2.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-213735-0ca4ddfb",
+  "trial": 5,
+  "height": 2.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-213735-0ca4ddfb",
+  "trial": 6,
+  "height": 2.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-213735-0ca4ddfb",
+  "trial": 7,
+  "height": 2.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-214343-88aea365",
+  "trial": 1,
+  "height": 2.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-214343-88aea365",
+  "trial": 2,
+  "height": 2.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-214343-88aea365",
+  "trial": 3,
+  "height": 2.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-214343-88aea365",
+  "trial": 4,
+  "height": 2.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-214343-88aea365",
+  "trial": 5,
+  "height": 2.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-214343-88aea365",
+  "trial": 6,
+  "height": 2.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-214343-88aea365",
+  "trial": 7,
+  "height": 2.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-214949-4ef2d2cd",
+  "trial": 1,
+  "height": 2.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-214949-4ef2d2cd",
+  "trial": 2,
+  "height": 2.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-214949-4ef2d2cd",
+  "trial": 3,
+  "height": 2.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-214949-4ef2d2cd",
+  "trial": 4,
+  "height": 2.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-214949-4ef2d2cd",
+  "trial": 5,
+  "height": 2.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-214949-4ef2d2cd",
+  "trial": 6,
+  "height": 2.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-214949-4ef2d2cd",
+  "trial": 7,
+  "height": 2.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-215558-74df8b6b",
+  "trial": 1,
+  "height": 2.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-215558-74df8b6b",
+  "trial": 2,
+  "height": 2.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-215558-74df8b6b",
+  "trial": 3,
+  "height": 2.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-215558-74df8b6b",
+  "trial": 4,
+  "height": 2.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-215558-74df8b6b",
+  "trial": 5,
+  "height": 2.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-215558-74df8b6b",
+  "trial": 6,
+  "height": 2.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-215558-74df8b6b",
+  "trial": 7,
+  "height": 2.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-220204-d9eca681",
+  "trial": 1,
+  "height": 2.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-220204-d9eca681",
+  "trial": 2,
+  "height": 2.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-220204-d9eca681",
+  "trial": 3,
+  "height": 2.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-220204-d9eca681",
+  "trial": 4,
+  "height": 2.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-220204-d9eca681",
+  "trial": 5,
+  "height": 2.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-220204-d9eca681",
+  "trial": 6,
+  "height": 2.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-220204-d9eca681",
+  "trial": 7,
+  "height": 2.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-221935-4cc9f2b5",
+  "trial": 1,
+  "height": 10.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-221935-4cc9f2b5",
+  "trial": 2,
+  "height": 10.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-221935-4cc9f2b5",
+  "trial": 3,
+  "height": 10.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-221935-4cc9f2b5",
+  "trial": 4,
+  "height": 10.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-221935-4cc9f2b5",
+  "trial": 5,
+  "height": 10.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-221935-4cc9f2b5",
+  "trial": 6,
+  "height": 10.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-221935-4cc9f2b5",
+  "trial": 7,
+  "height": 10.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-223048-bf5930c7",
+  "trial": 1,
+  "height": 10.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-223048-bf5930c7",
+  "trial": 2,
+  "height": 10.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-223048-bf5930c7",
+  "trial": 3,
+  "height": 10.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-223048-bf5930c7",
+  "trial": 4,
+  "height": 10.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-223048-bf5930c7",
+  "trial": 5,
+  "height": 10.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-223048-bf5930c7",
+  "trial": 6,
+  "height": 10.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-223048-bf5930c7",
+  "trial": 7,
+  "height": 10.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-224458-8cd055fd",
+  "trial": 1,
+  "height": 10.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-224458-8cd055fd",
+  "trial": 2,
+  "height": 10.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-224458-8cd055fd",
+  "trial": 3,
+  "height": 10.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-224458-8cd055fd",
+  "trial": 4,
+  "height": 10.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-224458-8cd055fd",
+  "trial": 5,
+  "height": 10.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-224458-8cd055fd",
+  "trial": 6,
+  "height": 10.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-224458-8cd055fd",
+  "trial": 7,
+  "height": 10.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-225104-0161edad",
+  "trial": 1,
+  "height": 10.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-225104-0161edad",
+  "trial": 2,
+  "height": 10.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-225104-0161edad",
+  "trial": 3,
+  "height": 10.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-225104-0161edad",
+  "trial": 4,
+  "height": 10.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-225104-0161edad",
+  "trial": 5,
+  "height": 10.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-225104-0161edad",
+  "trial": 6,
+  "height": 10.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-225104-0161edad",
+  "trial": 7,
+  "height": 10.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-225711-0fe3ff1c",
+  "trial": 1,
+  "height": 10.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-225711-0fe3ff1c",
+  "trial": 2,
+  "height": 10.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-225711-0fe3ff1c",
+  "trial": 3,
+  "height": 10.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-225711-0fe3ff1c",
+  "trial": 4,
+  "height": 10.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-225711-0fe3ff1c",
+  "trial": 5,
+  "height": 10.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-225711-0fe3ff1c",
+  "trial": 6,
+  "height": 10.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-225711-0fe3ff1c",
+  "trial": 7,
+  "height": 10.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-230321-f139fe53",
+  "trial": 1,
+  "height": 10.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-230321-f139fe53",
+  "trial": 2,
+  "height": 10.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-230321-f139fe53",
+  "trial": 3,
+  "height": 10.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-230321-f139fe53",
+  "trial": 4,
+  "height": 10.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-230321-f139fe53",
+  "trial": 5,
+  "height": 10.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-230321-f139fe53",
+  "trial": 6,
+  "height": 10.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-230321-f139fe53",
+  "trial": 7,
+  "height": 10.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-230929-e4e33904",
+  "trial": 1,
+  "height": 10.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-230929-e4e33904",
+  "trial": 2,
+  "height": 10.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-230929-e4e33904",
+  "trial": 3,
+  "height": 10.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-230929-e4e33904",
+  "trial": 4,
+  "height": 10.0,
+  "label": 1,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-230929-e4e33904",
+  "trial": 5,
+  "height": 10.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-230929-e4e33904",
+  "trial": 6,
+  "height": 10.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-230929-e4e33904",
+  "trial": 7,
+  "height": 10.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-231536-b5339050",
+  "trial": 1,
+  "height": 10.0,
+  "label": 2,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-231536-b5339050",
+  "trial": 2,
+  "height": 10.0,
+  "label": 0,
+  "workers": 0
+ },
+ {
+  "set_id": "20261216-231536-b5339050",
+  "trial": 3,
+  "height": 10.0,
+  "label": 3,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-231536-b5339050",
+  "trial": 4,
+  "height": 10.0,
+  "label": 1,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-231536-b5339050",
+  "trial": 5,
+  "height": 10.0,
+  "label": 2,
+  "workers": 2
+ },
+ {
+  "set_id": "20261216-231536-b5339050",
+  "trial": 6,
+  "height": 10.0,
+  "label": 3,
+  "workers": 4
+ },
+ {
+  "set_id": "20261216-231536-b5339050",
+  "trial": 7,
+  "height": 10.0,
+  "label": 1,
+  "workers": 2
+ }
+]

@@ -1,0 +1,7 @@
+__pycache__/
+/captures/video-comb/
+/captures/center-validation/
+/captures/waterfall-dataset/*
+!/captures/waterfall-dataset/README.md
+/captures/rediscovery/
+.vscode
